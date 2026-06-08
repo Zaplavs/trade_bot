@@ -4,7 +4,7 @@ from sklearn.ensemble import HistGradientBoostingClassifier
 import itertools
 import os
 
-FILENAME = 'BTC_USDT_1h_2020_to_now.csv'
+FILENAME = os.path.join(os.path.dirname(__file__), '..', 'data', 'BTC_USDT_1h_2020_to_now.csv')
 
 if not os.path.exists(FILENAME):
     print(f"❌ Ошибка: Файл {FILENAME} не найден.")

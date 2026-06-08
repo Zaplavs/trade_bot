@@ -60,8 +60,12 @@ df.set_index('timestamp', inplace=True)
 # Убираем дубликаты строк (на всякий случай, если биржа отдала что-то криво)
 df = df[~df.index.duplicated(keep='first')]
 
+import os
+
 # 6. Сохраняем в огромный файл
-filename = f"{symbol.replace('/', '_')}_{timeframe}_2020_to_now.csv"
+data_dir = os.path.join(os.path.dirname(__file__), '..', 'data')
+os.makedirs(data_dir, exist_ok=True)
+filename = os.path.join(data_dir, f"{symbol.replace('/', '_')}_{timeframe}_2020_to_now.csv")
 df.to_csv(filename)
 
 print(f"\n🎉 Готово! Всего собрано {len(df)} строк исторических данных.")
