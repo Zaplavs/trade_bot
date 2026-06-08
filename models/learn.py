@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import os
 
 # Имя твоего файла с данными
-FILENAME = 'BTC_USDT_1h_2020_to_now.csv'
+FILENAME = os.path.join(os.path.dirname(__file__), '..', 'data', 'BTC_USDT_1h_2020_to_now.csv')
 
 if not os.path.exists(FILENAME):
     print(f"❌ Ошибка: Файл {FILENAME} не найден в текущей папке.")

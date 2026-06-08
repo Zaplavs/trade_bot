@@ -34,8 +34,12 @@ print(df.head(3))
 print("\nПоследние 3 строки данных:")
 print(df.tail(3))
 
+import os
+
 # 6. Сохраняем в файл для машинного обучения
-filename = f"{symbol.replace('/', '_')}_{timeframe}_data.csv"
+data_dir = os.path.join(os.path.dirname(__file__), '..', 'data')
+os.makedirs(data_dir, exist_ok=True)
+filename = os.path.join(data_dir, f"{symbol.replace('/', '_')}_{timeframe}_data.csv")
 df.to_csv(filename)
 
 print(f"\nУспех! Скачано {len(df)} свечей. Данные сохранены в файл: {filename}")
