@@ -3,6 +3,7 @@ import numpy as np
 import logging
 import os
 import sys
+import joblib
 from sklearn.ensemble import HistGradientBoostingClassifier
 
 # Configure logging
@@ -116,8 +117,7 @@ def engineer_features(df):
     period52_low = df['low'].rolling(window=52).min()
     df['Senkou_Span_B'] = ((period52_high + period52_low) / 2).shift(26)
 
-    # Chikou Span (Lagging Span): Close shifted back 26 periods
-    df['Chikou_Span'] = df['close'].shift(-26)
+    # Removed Chikou Span calculation to prevent look-ahead bias
 
     return df
 
@@ -336,4 +336,12 @@ if __name__ == '__main__':
     logger.info(f"Capital: {best_overall_capital:.4f} | Win Rate: {best_overall_config['WinRate']:.2f}% | Trades: {best_overall_config['Trades']}")
     logger.info(f"Best Config -> Conf: {best_overall_config['Conf']:.2f}, TP: {best_overall_config['TP']*100:.1f}%, SL: {best_overall_config['SL']*100:.1f}%")
     logger.info("==================================================================")
+
+    # Save the best model
+    if best_overall_model:
+        best_model_obj = models[best_overall_model]
+        model_filename = os.path.join(os.path.dirname(__file__), 'best_model.joblib')
+        joblib.dump(best_model_obj, model_filename)
+        logger.info(f"💾 Best model saved to: {model_filename}")
+
     logger.info("🚀 Full Model Evaluation Pipeline Complete!")

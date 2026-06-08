@@ -132,3 +132,239 @@ Super Model Top 5 Strategies:
 2026-06-08 10:27:32,987 - evaluate_all - INFO - Best Config -> Conf: 0.55, TP: 1.5%, SL: 1.5%
 2026-06-08 10:27:32,987 - evaluate_all - INFO - ==================================================================
 2026-06-08 10:27:32,987 - evaluate_all - INFO - 🚀 Full Model Evaluation Pipeline Complete!
+2026-06-08 10:30:38,784 - evaluate_all - INFO - 1. Loading historical data...
+2026-06-08 10:30:39,016 - evaluate_all - INFO - Loaded 56365 rows.
+2026-06-08 10:30:39,017 - evaluate_all - INFO - 2. Calculating advanced technical indicators and features...
+2026-06-08 10:30:39,241 - evaluate_all - INFO - 3. Creating dynamic targets for Long/Short/Cash (Horizon: 6, Target Move: 0.008)...
+2026-06-08 10:30:39,373 - evaluate_all - INFO - Features and targets computed. Data shape: (56140, 49)
+2026-06-08 10:30:39,373 - evaluate_all - INFO - 4. Preparing data and training models...
+2026-06-08 10:30:39,376 - evaluate_all - INFO - Training on 44912 samples with 40 features. Testing on 11228 samples.
+2026-06-08 10:30:39,376 - evaluate_all - INFO - Training Baseline Model (HistGradientBoostingClassifier, lr=0.05, max_iter=200)...
+2026-06-08 10:30:44,237 - evaluate_all - INFO - Training Advanced Model (HistGradientBoostingClassifier, lr=0.03, max_iter=300)...
+2026-06-08 10:30:54,721 - evaluate_all - INFO - Training Super Model (HistGradientBoostingClassifier, lr=0.02, max_iter=500)...
+2026-06-08 10:31:23,261 - evaluate_all - INFO - Models trained successfully.
+2026-06-08 10:31:23,262 - evaluate_all - INFO -
+5. Running Backtest Simulations for all models...
+2026-06-08 10:31:23,262 - evaluate_all - INFO -
+--- Evaluating Baseline Model ---
+2026-06-08 10:32:06,770 - evaluate_all - INFO -
+--- Evaluating Advanced Model ---
+2026-06-08 10:32:50,562 - evaluate_all - INFO -
+--- Evaluating Super Model ---
+2026-06-08 10:33:36,200 - evaluate_all - INFO -
+==================================================================
+2026-06-08 10:33:36,200 - evaluate_all - INFO - 6. FINAL RESULTS COMPARISON
+2026-06-08 10:33:36,200 - evaluate_all - INFO - ==================================================================
+2026-06-08 10:33:36,201 - evaluate_all - INFO -
+Baseline Model Top 5 Strategies:
+2026-06-08 10:33:36,201 - evaluate_all - INFO - Conf   | TP     | SL     | Trades | Win Rate  | CAPITAL
+2026-06-08 10:33:36,201 - evaluate_all - INFO - -----------------------------------------------------------------
+2026-06-08 10:33:36,202 - evaluate_all - INFO - 0.48   |  1.5% |  1.5% | 654    | 48.32%    | 0.9432
+2026-06-08 10:33:36,202 - evaluate_all - INFO - 0.48   |  2.5% |  1.5% | 608    | 45.56%    | 0.9348
+2026-06-08 10:33:36,202 - evaluate_all - INFO - 0.48   |  1.5% |  2.0% | 628    | 48.73%    | 0.9171
+2026-06-08 10:33:36,203 - evaluate_all - INFO - 0.48   |  2.0% |  1.5% | 624    | 46.47%    | 0.9150
+2026-06-08 10:33:36,203 - evaluate_all - INFO - 0.55   |  2.5% |  2.0% | 389    | 44.99%    | 0.8806
+2026-06-08 10:33:36,204 - evaluate_all - INFO -
+Advanced Model Top 5 Strategies:
+2026-06-08 10:33:36,204 - evaluate_all - INFO - Conf   | TP     | SL     | Trades | Win Rate  | CAPITAL
+2026-06-08 10:33:36,204 - evaluate_all - INFO - -----------------------------------------------------------------
+2026-06-08 10:33:36,204 - evaluate_all - INFO - 0.55   |  1.5% |  1.5% | 545    | 50.28%    | 1.0850
+2026-06-08 10:33:36,205 - evaluate_all - INFO - 0.55   |  2.5% |  1.5% | 505    | 45.94%    | 1.0129
+2026-06-08 10:33:36,205 - evaluate_all - INFO - 0.50   |  2.5% |  1.5% | 656    | 46.65%    | 0.9864
+2026-06-08 10:33:36,205 - evaluate_all - INFO - 0.50   |  2.5% |  2.0% | 629    | 47.54%    | 0.9844
+2026-06-08 10:33:36,205 - evaluate_all - INFO - 0.55   |  2.0% |  1.5% | 517    | 46.62%    | 0.9376
+2026-06-08 10:33:36,206 - evaluate_all - INFO -
+Super Model Top 5 Strategies:
+2026-06-08 10:33:36,206 - evaluate_all - INFO - Conf   | TP     | SL     | Trades | Win Rate  | CAPITAL
+2026-06-08 10:33:36,206 - evaluate_all - INFO - -----------------------------------------------------------------
+2026-06-08 10:33:36,206 - evaluate_all - INFO - 0.55   |  2.5% |  2.0% | 563    | 46.00%    | 0.8125
+2026-06-08 10:33:36,207 - evaluate_all - INFO - 0.53   |  2.5% |  2.0% | 610    | 46.23%    | 0.7902
+2026-06-08 10:33:36,207 - evaluate_all - INFO - 0.55   |  2.5% |  1.5% | 587    | 44.97%    | 0.7766
+2026-06-08 10:33:36,207 - evaluate_all - INFO - 0.53   |  1.5% |  1.5% | 680    | 48.24%    | 0.7719
+2026-06-08 10:33:36,207 - evaluate_all - INFO - 0.53   |  1.5% |  2.0% | 649    | 49.31%    | 0.7709
+2026-06-08 10:33:36,208 - evaluate_all - INFO -
+==================================================================
+2026-06-08 10:33:36,208 - evaluate_all - INFO - Market Capital (Buy & Hold): 0.6299
+2026-06-08 10:33:36,208 - evaluate_all - INFO - 🏆 BEST OVERALL MODEL: Advanced Model
+2026-06-08 10:33:36,208 - evaluate_all - INFO - Capital: 1.0850 | Win Rate: 50.28% | Trades: 545
+2026-06-08 10:33:36,208 - evaluate_all - INFO - Best Config -> Conf: 0.55, TP: 1.5%, SL: 1.5%
+2026-06-08 10:33:36,208 - evaluate_all - INFO - ==================================================================
+2026-06-08 10:33:36,493 - evaluate_all - INFO - 💾 Best model saved to: /app/models/best_model.joblib
+2026-06-08 10:33:36,494 - evaluate_all - INFO - 🚀 Full Model Evaluation Pipeline Complete!
+2026-06-08 10:34:59,172 - evaluate_all - INFO - 1. Loading historical data...
+2026-06-08 10:34:59,277 - evaluate_all - INFO - Loaded 56365 rows.
+2026-06-08 10:34:59,277 - evaluate_all - INFO - 2. Calculating advanced technical indicators and features...
+2026-06-08 10:34:59,398 - evaluate_all - INFO - 3. Creating dynamic targets for Long/Short/Cash (Horizon: 6, Target Move: 0.008)...
+2026-06-08 10:34:59,431 - evaluate_all - INFO - Features and targets computed. Data shape: (56140, 49)
+2026-06-08 10:34:59,432 - evaluate_all - INFO - 4. Preparing data and training models...
+2026-06-08 10:34:59,434 - evaluate_all - INFO - Training on 44912 samples with 40 features. Testing on 11228 samples.
+2026-06-08 10:34:59,434 - evaluate_all - INFO - Training Baseline Model (HistGradientBoostingClassifier, lr=0.05, max_iter=200)...
+2026-06-08 10:35:04,451 - evaluate_all - INFO - Training Advanced Model (HistGradientBoostingClassifier, lr=0.03, max_iter=300)...
+2026-06-08 10:35:14,189 - evaluate_all - INFO - Training Super Model (HistGradientBoostingClassifier, lr=0.02, max_iter=500)...
+2026-06-08 10:35:52,274 - evaluate_all - INFO - Models trained successfully.
+2026-06-08 10:35:52,274 - evaluate_all - INFO -
+5. Running Backtest Simulations for all models...
+2026-06-08 10:35:52,274 - evaluate_all - INFO -
+--- Evaluating Baseline Model ---
+2026-06-08 10:36:40,373 - evaluate_all - INFO -
+--- Evaluating Advanced Model ---
+2026-06-08 10:37:24,891 - evaluate_all - INFO -
+--- Evaluating Super Model ---
+2026-06-08 10:38:10,538 - evaluate_all - INFO -
+==================================================================
+2026-06-08 10:38:10,538 - evaluate_all - INFO - 6. FINAL RESULTS COMPARISON
+2026-06-08 10:38:10,538 - evaluate_all - INFO - ==================================================================
+2026-06-08 10:38:10,539 - evaluate_all - INFO -
+Baseline Model Top 5 Strategies:
+2026-06-08 10:38:10,539 - evaluate_all - INFO - Conf   | TP     | SL     | Trades | Win Rate  | CAPITAL
+2026-06-08 10:38:10,539 - evaluate_all - INFO - -----------------------------------------------------------------
+2026-06-08 10:38:10,540 - evaluate_all - INFO - 0.48   |  1.5% |  1.5% | 654    | 48.32%    | 0.9432
+2026-06-08 10:38:10,540 - evaluate_all - INFO - 0.48   |  2.5% |  1.5% | 608    | 45.56%    | 0.9348
+2026-06-08 10:38:10,541 - evaluate_all - INFO - 0.48   |  1.5% |  2.0% | 628    | 48.73%    | 0.9171
+2026-06-08 10:38:10,541 - evaluate_all - INFO - 0.48   |  2.0% |  1.5% | 624    | 46.47%    | 0.9150
+2026-06-08 10:38:10,541 - evaluate_all - INFO - 0.55   |  2.5% |  2.0% | 389    | 44.99%    | 0.8806
+2026-06-08 10:38:10,542 - evaluate_all - INFO -
+Advanced Model Top 5 Strategies:
+2026-06-08 10:38:10,542 - evaluate_all - INFO - Conf   | TP     | SL     | Trades | Win Rate  | CAPITAL
+2026-06-08 10:38:10,542 - evaluate_all - INFO - -----------------------------------------------------------------
+2026-06-08 10:38:10,543 - evaluate_all - INFO - 0.55   |  1.5% |  1.5% | 545    | 50.28%    | 1.0850
+2026-06-08 10:38:10,543 - evaluate_all - INFO - 0.55   |  2.5% |  1.5% | 505    | 45.94%    | 1.0129
+2026-06-08 10:38:10,543 - evaluate_all - INFO - 0.50   |  2.5% |  1.5% | 656    | 46.65%    | 0.9864
+2026-06-08 10:38:10,543 - evaluate_all - INFO - 0.50   |  2.5% |  2.0% | 629    | 47.54%    | 0.9844
+2026-06-08 10:38:10,543 - evaluate_all - INFO - 0.55   |  2.0% |  1.5% | 517    | 46.62%    | 0.9376
+2026-06-08 10:38:10,544 - evaluate_all - INFO -
+Super Model Top 5 Strategies:
+2026-06-08 10:38:10,545 - evaluate_all - INFO - Conf   | TP     | SL     | Trades | Win Rate  | CAPITAL
+2026-06-08 10:38:10,545 - evaluate_all - INFO - -----------------------------------------------------------------
+2026-06-08 10:38:10,545 - evaluate_all - INFO - 0.55   |  2.5% |  2.0% | 563    | 46.00%    | 0.8125
+2026-06-08 10:38:10,545 - evaluate_all - INFO - 0.53   |  2.5% |  2.0% | 610    | 46.23%    | 0.7902
+2026-06-08 10:38:10,546 - evaluate_all - INFO - 0.55   |  2.5% |  1.5% | 587    | 44.97%    | 0.7766
+2026-06-08 10:38:10,546 - evaluate_all - INFO - 0.53   |  1.5% |  1.5% | 680    | 48.24%    | 0.7719
+2026-06-08 10:38:10,546 - evaluate_all - INFO - 0.53   |  1.5% |  2.0% | 649    | 49.31%    | 0.7709
+2026-06-08 10:38:10,546 - evaluate_all - INFO -
+==================================================================
+2026-06-08 10:38:10,546 - evaluate_all - INFO - Market Capital (Buy & Hold): 0.6299
+2026-06-08 10:38:10,546 - evaluate_all - INFO - 🏆 BEST OVERALL MODEL: Advanced Model
+2026-06-08 10:38:10,547 - evaluate_all - INFO - Capital: 1.0850 | Win Rate: 50.28% | Trades: 545
+2026-06-08 10:38:10,547 - evaluate_all - INFO - Best Config -> Conf: 0.55, TP: 1.5%, SL: 1.5%
+2026-06-08 10:38:10,547 - evaluate_all - INFO - ==================================================================
+2026-06-08 10:38:10,797 - evaluate_all - INFO - 💾 Best model saved to: /app/models/best_model.joblib
+2026-06-08 10:38:10,798 - evaluate_all - INFO - 🚀 Full Model Evaluation Pipeline Complete!
+2026-06-08 10:40:52,841 - evaluate_all - INFO - 1. Loading historical data...
+2026-06-08 10:40:53,072 - evaluate_all - INFO - Loaded 56365 rows.
+2026-06-08 10:40:53,072 - evaluate_all - INFO - 2. Calculating advanced technical indicators and features...
+2026-06-08 10:40:53,290 - evaluate_all - INFO - 3. Creating dynamic targets for Long/Short/Cash (Horizon: 6, Target Move: 0.008)...
+2026-06-08 10:40:53,417 - evaluate_all - INFO - Features and targets computed. Data shape: (56166, 48)
+2026-06-08 10:40:53,417 - evaluate_all - INFO - 4. Preparing data and training models...
+2026-06-08 10:40:53,419 - evaluate_all - INFO - Training on 44932 samples with 39 features. Testing on 11234 samples.
+2026-06-08 10:40:53,419 - evaluate_all - INFO - Training Baseline Model (HistGradientBoostingClassifier, lr=0.05, max_iter=200)...
+2026-06-08 10:40:57,901 - evaluate_all - INFO - Training Advanced Model (HistGradientBoostingClassifier, lr=0.03, max_iter=300)...
+2026-06-08 10:41:07,310 - evaluate_all - INFO - Training Super Model (HistGradientBoostingClassifier, lr=0.02, max_iter=500)...
+2026-06-08 10:41:34,878 - evaluate_all - INFO - Models trained successfully.
+2026-06-08 10:41:34,878 - evaluate_all - INFO -
+5. Running Backtest Simulations for all models...
+2026-06-08 10:41:34,878 - evaluate_all - INFO -
+--- Evaluating Baseline Model ---
+2026-06-08 10:42:22,002 - evaluate_all - INFO -
+--- Evaluating Advanced Model ---
+2026-06-08 10:43:05,568 - evaluate_all - INFO -
+--- Evaluating Super Model ---
+2026-06-08 10:43:52,481 - evaluate_all - INFO -
+==================================================================
+2026-06-08 10:43:52,481 - evaluate_all - INFO - 6. FINAL RESULTS COMPARISON
+2026-06-08 10:43:52,481 - evaluate_all - INFO - ==================================================================
+2026-06-08 10:43:52,482 - evaluate_all - INFO -
+Baseline Model Top 5 Strategies:
+2026-06-08 10:43:52,483 - evaluate_all - INFO - Conf   | TP     | SL     | Trades | Win Rate  | CAPITAL
+2026-06-08 10:43:52,483 - evaluate_all - INFO - -----------------------------------------------------------------
+2026-06-08 10:43:52,483 - evaluate_all - INFO - 0.55   |  1.5% |  1.5% | 451    | 43.24%    | 0.4953
+2026-06-08 10:43:52,483 - evaluate_all - INFO - 0.55   |  2.5% |  1.5% | 431    | 39.68%    | 0.4861
+2026-06-08 10:43:52,484 - evaluate_all - INFO - 0.55   |  2.0% |  1.5% | 435    | 40.69%    | 0.4600
+2026-06-08 10:43:52,484 - evaluate_all - INFO - 0.55   |  1.5% |  2.0% | 432    | 43.98%    | 0.4490
+2026-06-08 10:43:52,484 - evaluate_all - INFO - 0.55   |  1.5% |  1.0% | 499    | 40.08%    | 0.4408
+2026-06-08 10:43:52,485 - evaluate_all - INFO -
+Advanced Model Top 5 Strategies:
+2026-06-08 10:43:52,485 - evaluate_all - INFO - Conf   | TP     | SL     | Trades | Win Rate  | CAPITAL
+2026-06-08 10:43:52,485 - evaluate_all - INFO - -----------------------------------------------------------------
+2026-06-08 10:43:52,486 - evaluate_all - INFO - 0.55   |  1.5% |  1.5% | 578    | 45.33%    | 0.4456
+2026-06-08 10:43:52,486 - evaluate_all - INFO - 0.55   |  2.5% |  1.5% | 552    | 41.30%    | 0.4219
+2026-06-08 10:43:52,486 - evaluate_all - INFO - 0.53   |  1.5% |  1.5% | 635    | 45.35%    | 0.4113
+2026-06-08 10:43:52,486 - evaluate_all - INFO - 0.55   |  2.0% |  1.5% | 558    | 42.29%    | 0.4046
+2026-06-08 10:43:52,486 - evaluate_all - INFO - 0.55   |  1.5% |  1.0% | 648    | 40.90%    | 0.3808
+2026-06-08 10:43:52,487 - evaluate_all - INFO -
+Super Model Top 5 Strategies:
+2026-06-08 10:43:52,487 - evaluate_all - INFO - Conf   | TP     | SL     | Trades | Win Rate  | CAPITAL
+2026-06-08 10:43:52,487 - evaluate_all - INFO - -----------------------------------------------------------------
+2026-06-08 10:43:52,488 - evaluate_all - INFO - 0.53   |  1.5% |  1.5% | 650    | 46.92%    | 0.4456
+2026-06-08 10:43:52,488 - evaluate_all - INFO - 0.55   |  1.5% |  1.5% | 587    | 46.34%    | 0.4445
+2026-06-08 10:43:52,488 - evaluate_all - INFO - 0.53   |  1.5% |  2.0% | 619    | 47.66%    | 0.4081
+2026-06-08 10:43:52,488 - evaluate_all - INFO - 0.53   |  1.5% |  1.0% | 717    | 42.54%    | 0.3933
+2026-06-08 10:43:52,489 - evaluate_all - INFO - 0.55   |  1.5% |  2.0% | 560    | 46.61%    | 0.3895
+2026-06-08 10:43:52,489 - evaluate_all - INFO -
+==================================================================
+2026-06-08 10:43:52,489 - evaluate_all - INFO - Market Capital (Buy & Hold): 0.6527
+2026-06-08 10:43:52,489 - evaluate_all - INFO - 🏆 BEST OVERALL MODEL: Baseline Model
+2026-06-08 10:43:52,489 - evaluate_all - INFO - Capital: 0.4953 | Win Rate: 43.24% | Trades: 451
+2026-06-08 10:43:52,489 - evaluate_all - INFO - Best Config -> Conf: 0.55, TP: 1.5%, SL: 1.5%
+2026-06-08 10:43:52,489 - evaluate_all - INFO - ==================================================================
+2026-06-08 10:43:52,695 - evaluate_all - INFO - 💾 Best model saved to: /app/models/best_model.joblib
+2026-06-08 10:43:52,695 - evaluate_all - INFO - 🚀 Full Model Evaluation Pipeline Complete!
+2026-06-08 10:45:08,305 - evaluate_all - INFO - 1. Loading historical data...
+2026-06-08 10:45:08,410 - evaluate_all - INFO - Loaded 56365 rows.
+2026-06-08 10:45:08,410 - evaluate_all - INFO - 2. Calculating advanced technical indicators and features...
+2026-06-08 10:45:08,527 - evaluate_all - INFO - 3. Creating dynamic targets for Long/Short/Cash (Horizon: 6, Target Move: 0.008)...
+2026-06-08 10:45:08,559 - evaluate_all - INFO - Features and targets computed. Data shape: (56166, 48)
+2026-06-08 10:45:08,559 - evaluate_all - INFO - 4. Preparing data and training models...
+2026-06-08 10:45:08,561 - evaluate_all - INFO - Training on 44932 samples with 39 features. Testing on 11234 samples.
+2026-06-08 10:45:08,562 - evaluate_all - INFO - Training Baseline Model (HistGradientBoostingClassifier, lr=0.05, max_iter=200)...
+2026-06-08 10:45:12,585 - evaluate_all - INFO - Training Advanced Model (HistGradientBoostingClassifier, lr=0.03, max_iter=300)...
+2026-06-08 10:45:21,991 - evaluate_all - INFO - Training Super Model (HistGradientBoostingClassifier, lr=0.02, max_iter=500)...
+2026-06-08 10:45:52,065 - evaluate_all - INFO - Models trained successfully.
+2026-06-08 10:45:52,065 - evaluate_all - INFO -
+5. Running Backtest Simulations for all models...
+2026-06-08 10:45:52,065 - evaluate_all - INFO -
+--- Evaluating Baseline Model ---
+2026-06-08 10:46:36,594 - evaluate_all - INFO -
+--- Evaluating Advanced Model ---
+2026-06-08 10:47:21,467 - evaluate_all - INFO -
+--- Evaluating Super Model ---
+2026-06-08 10:48:09,035 - evaluate_all - INFO -
+==================================================================
+2026-06-08 10:48:09,036 - evaluate_all - INFO - 6. FINAL RESULTS COMPARISON
+2026-06-08 10:48:09,036 - evaluate_all - INFO - ==================================================================
+2026-06-08 10:48:09,037 - evaluate_all - INFO -
+Baseline Model Top 5 Strategies:
+2026-06-08 10:48:09,037 - evaluate_all - INFO - Conf   | TP     | SL     | Trades | Win Rate  | CAPITAL
+2026-06-08 10:48:09,037 - evaluate_all - INFO - -----------------------------------------------------------------
+2026-06-08 10:48:09,038 - evaluate_all - INFO - 0.55   |  1.5% |  1.5% | 451    | 43.24%    | 0.4953
+2026-06-08 10:48:09,038 - evaluate_all - INFO - 0.55   |  2.5% |  1.5% | 431    | 39.68%    | 0.4861
+2026-06-08 10:48:09,038 - evaluate_all - INFO - 0.55   |  2.0% |  1.5% | 435    | 40.69%    | 0.4600
+2026-06-08 10:48:09,038 - evaluate_all - INFO - 0.55   |  1.5% |  2.0% | 432    | 43.98%    | 0.4490
+2026-06-08 10:48:09,038 - evaluate_all - INFO - 0.55   |  1.5% |  1.0% | 499    | 40.08%    | 0.4408
+2026-06-08 10:48:09,039 - evaluate_all - INFO -
+Advanced Model Top 5 Strategies:
+2026-06-08 10:48:09,039 - evaluate_all - INFO - Conf   | TP     | SL     | Trades | Win Rate  | CAPITAL
+2026-06-08 10:48:09,039 - evaluate_all - INFO - -----------------------------------------------------------------
+2026-06-08 10:48:09,040 - evaluate_all - INFO - 0.55   |  1.5% |  1.5% | 578    | 45.33%    | 0.4456
+2026-06-08 10:48:09,040 - evaluate_all - INFO - 0.55   |  2.5% |  1.5% | 552    | 41.30%    | 0.4219
+2026-06-08 10:48:09,040 - evaluate_all - INFO - 0.53   |  1.5% |  1.5% | 635    | 45.35%    | 0.4113
+2026-06-08 10:48:09,040 - evaluate_all - INFO - 0.55   |  2.0% |  1.5% | 558    | 42.29%    | 0.4046
+2026-06-08 10:48:09,041 - evaluate_all - INFO - 0.55   |  1.5% |  1.0% | 648    | 40.90%    | 0.3808
+2026-06-08 10:48:09,041 - evaluate_all - INFO -
+Super Model Top 5 Strategies:
+2026-06-08 10:48:09,041 - evaluate_all - INFO - Conf   | TP     | SL     | Trades | Win Rate  | CAPITAL
+2026-06-08 10:48:09,041 - evaluate_all - INFO - -----------------------------------------------------------------
+2026-06-08 10:48:09,042 - evaluate_all - INFO - 0.53   |  1.5% |  1.5% | 650    | 46.92%    | 0.4456
+2026-06-08 10:48:09,042 - evaluate_all - INFO - 0.55   |  1.5% |  1.5% | 587    | 46.34%    | 0.4445
+2026-06-08 10:48:09,042 - evaluate_all - INFO - 0.53   |  1.5% |  2.0% | 619    | 47.66%    | 0.4081
+2026-06-08 10:48:09,043 - evaluate_all - INFO - 0.53   |  1.5% |  1.0% | 717    | 42.54%    | 0.3933
+2026-06-08 10:48:09,043 - evaluate_all - INFO - 0.55   |  1.5% |  2.0% | 560    | 46.61%    | 0.3895
+2026-06-08 10:48:09,043 - evaluate_all - INFO -
+==================================================================
+2026-06-08 10:48:09,043 - evaluate_all - INFO - Market Capital (Buy & Hold): 0.6527
+2026-06-08 10:48:09,043 - evaluate_all - INFO - 🏆 BEST OVERALL MODEL: Baseline Model
+2026-06-08 10:48:09,043 - evaluate_all - INFO - Capital: 0.4953 | Win Rate: 43.24% | Trades: 451
+2026-06-08 10:48:09,043 - evaluate_all - INFO - Best Config -> Conf: 0.55, TP: 1.5%, SL: 1.5%
+2026-06-08 10:48:09,043 - evaluate_all - INFO - ==================================================================
+2026-06-08 10:48:09,194 - evaluate_all - INFO - 💾 Best model saved to: /app/models/best_model.joblib
+2026-06-08 10:48:09,194 - evaluate_all - INFO - 🚀 Full Model Evaluation Pipeline Complete!
